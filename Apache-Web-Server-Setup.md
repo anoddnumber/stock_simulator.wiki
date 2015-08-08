@@ -1,9 +1,10 @@
 Config files in /private/etc/apache2 (same as /etc/apache2).
 
 To Start, Stop, and Restart Apache:
-sudo apachectl start
-sudo apachectl stop
-sudo apachectl restart
+
+    sudo apachectl start
+    sudo apachectl stop
+    sudo apachectl restart
 
 For permission denied:
 http://www.petefreitag.com/item/793.cfm
