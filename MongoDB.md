@@ -9,4 +9,4 @@ Here are some useful links: <br>
 http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/ - installing MongoDB <br>
 https://api.mongodb.org/python/current/tutorial.html - basic tutorial for using MongoDB/PyMongo <br>
 https://api.mongodb.org/python/current/ - PyMongo Documentation <br>
-
+http://docs.mongodb.org/getting-started/shell/client/ - mongo shell help <br>
