@@ -5,7 +5,13 @@ MongoDB writes data into the /data/db directory by default (which you have to cr
     mongod (if using /data/db)
     mongod --dbpath <path to data directory> (if using different path)
 
-Here are some useful links: <br>
+Use the following command to access and manipulate the databases on your computer with MongoDB Shell:
+
+    mongo
+
+More information in the link below about mongo shell help.
+
+#Useful Links
 http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/ - installing MongoDB <br>
 https://api.mongodb.org/python/current/tutorial.html - basic tutorial for using MongoDB/PyMongo <br>
 https://api.mongodb.org/python/current/ - PyMongo Documentation <br>
