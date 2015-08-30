@@ -1,5 +1,6 @@
 We are using MongoDB as our database. We are also using PyMongo to interact with MongoDB (MongoDB APIs) with Python.
 
+#Useful Commands
 MongoDB writes data into the /data/db directory by default (which you have to create). You can create your own data directory somewhere else though (without needing the db directory..I think). Use the following command that starts the database which listens on port 27017 by default:
 
     mongod (if using /data/db)
@@ -9,7 +10,11 @@ Use the following command to access and manipulate the databases on your compute
 
     mongo
 
-More information in the link below about mongo shell help.
+More information in the Useful Links section below about mongo shell help.
+
+To delete all documents in a collection (in this case the collection is 'users'):
+
+    db.users.remove({})
 
 #Useful Links
 http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/ - installing MongoDB <br>
