@@ -1,4 +1,3 @@
 Welcome to the stock_simulator wiki!
 
-This project uses HTML5, Javascript, and CSS to create a stock market simulator.
-Using CocoonJS, we can deploy it onto Android and iOS in addition to the web.
+This project uses HTML5, Javascript, CSS, MongoDB, PyMongo, and Flask to create a stock market simulator web application. For more information, please read the README.md in the project.
