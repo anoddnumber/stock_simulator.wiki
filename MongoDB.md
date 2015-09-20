@@ -16,6 +16,10 @@ To delete all documents in a collection (in this case the collection is 'users')
 
     db.users.remove({})
 
+To update all documents in a collection (in this case, we update all documents in the users collection to have a property called cash with value 50000):
+
+    db.users.find().forEach(function(item){db.users.update({_id: item._id}, {$set: { cash: 50000 }}) })
+
 #Useful Links
 http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/ - installing MongoDB <br>
 https://api.mongodb.org/python/current/tutorial.html - basic tutorial for using MongoDB/PyMongo <br>
