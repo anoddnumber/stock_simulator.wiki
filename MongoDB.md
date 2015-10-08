@@ -10,6 +10,10 @@ Use the following command to access and manipulate the databases on your compute
 
     mongo
 
+To see what databases exist:
+
+    show dbs
+
 More information in the Useful Links section below about mongo shell help.
 
 To delete all documents in a collection (in this case the collection is 'users'):
