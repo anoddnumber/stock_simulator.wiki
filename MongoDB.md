@@ -14,6 +14,10 @@ To see what databases exist:
 
     show dbs
 
+To see all information in the users collection
+
+    db.users.find()
+
 More information in the Useful Links section below about mongo shell help.
 
 To delete all documents in a collection (in this case the collection is 'users'):
