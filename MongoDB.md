@@ -28,10 +28,13 @@ To update all documents in a collection (in this case, we update all documents i
 
     db.users.find().forEach(function(item){db.users.update({_id: item._id}, {$set: { cash: 50000 }}) })
 
-To update a specific field
+To update a specific field:
 
     db.users.update({"username" : "z"}, {$set: { "stocks_owned.AMZN" : { "670_02" : 4 }}})
 
+To filter when querying:
+
+    db.users.find({"username":"a"}, {"stocks_owned.FB" : 1, _id : 0})
 #Useful Links
 http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/ - installing MongoDB <br>
 https://api.mongodb.org/python/current/tutorial.html - basic tutorial for using MongoDB/PyMongo <br>
