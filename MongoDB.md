@@ -33,3 +33,4 @@ http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/ - installing Mo
 https://api.mongodb.org/python/current/tutorial.html - basic tutorial for using MongoDB/PyMongo <br>
 https://api.mongodb.org/python/current/ - PyMongo Documentation <br>
 http://docs.mongodb.org/getting-started/shell/client/ - mongo shell help <br>
+https://docs.mongodb.org/manual/tutorial/query-documents/ - mongo query selection help, including embedded documents<br>
