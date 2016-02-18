@@ -9,6 +9,6 @@ Basics - By April 30
 
 Additional
 
-* Features - leveling system and experience, reports (emailed/downloadable), statistics, salary, stock symbols, settings
+* Features - leveling system and experience, reports (emailed/downloadable), statistics, salary, stock symbols, settings, after hours data, real time data
 * Animation, Sound
 * Our our brand symbol
