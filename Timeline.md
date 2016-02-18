@@ -10,4 +10,4 @@ Basics - By April 30
 Additional
 
 * Features - leveling system and experience, reports (emailed/downloadable), statistics, salary
-* Animation
+* Animation, Sound
