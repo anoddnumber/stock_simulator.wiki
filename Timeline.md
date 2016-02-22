@@ -1,8 +1,8 @@
 Basics - By April 30
 
-* Features - Login, Create Account, Buy stock, Sell stock, View stock owned, View stock information, Search stocks, Sort stocks, remember me
-* Good UI - styled navigation bar, basic error messages, display user information (cash available), stock info page, profile page, stocks page, login/create account page
-* Backend - Send emails, verification link, captcha, encrypted and salted passwords, cookies
+* Features - Login, Create Account, Buy stock, Sell stock, View stock owned, View stock information, Search stocks, Sort stocks, remember me, commission (when buying)
+* Good UI - styled navigation bar, basic error messages, display user information (cash available), stock info page, profile page, stocks page, login/create account page, spinners
+* Backend - Send emails, email verification link, captcha, encrypted and salted passwords, cookies, logging, unit tests, https, 
 
 
 
