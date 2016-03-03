@@ -4,7 +4,7 @@ To test/preview:
 Open command prompt > mongod --dbpath C:\Users\awong\Desktop\Projects\simulator2\db_data <br>
 
 2) Start the web server: <br>
-Open command prompt > cd [directory path] > python app.py <br>
+Open command prompt > cd [directory path] > python simulator.py <br>
 (cd C:\Users\awong\Desktop\Projects\simulator2\stock_simulator) <br>
 (cd C:\Users\awong\Documents\workspace\stock_simulator) <br>
 
