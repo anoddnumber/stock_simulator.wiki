@@ -5,3 +5,6 @@ http://dev.markitondemand.com/MODApis/ - possibly a better solution to get stock
 
 * https://www.chromeexperiments.com/webgl
 * https://daneden.github.io/animate.css/
+
+
+pip on Windows: python -m pip
