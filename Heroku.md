@@ -1,1 +1,2 @@
 Using Heroku to deploy our app for now.https://infinite-springs-69471.herokuapp.com
+http://stackoverflow.com/questions/17260338/deploying-flask-with-heroku
