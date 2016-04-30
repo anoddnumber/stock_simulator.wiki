@@ -44,6 +44,9 @@ Create a role:
 
     db.runCommand({ createRole: "readWriteUser", privileges:[{resource: {db:"heroku_jnccm4lq",collection:"user"}, actions["find","insert","remove","update"]}], roles:[]})
 
+Grant a role:
+
+    db.runCommand({grantRolesToUser: "heroku_jnccm4lq", roles: [{role: "readWriteUser", db: "heroku_jnccm4lq"}]})
 #Useful Links
 http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/ - installing MongoDB <br>
 https://api.mongodb.org/python/current/tutorial.html - basic tutorial for using MongoDB/PyMongo <br>
