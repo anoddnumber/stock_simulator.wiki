@@ -4,3 +4,5 @@ http://stackoverflow.com/questions/17260338/deploying-flask-with-heroku
 For DB hosting: https://mlab.com/home?newAccount=1 
 
 mlab setup - https://devcenter.heroku.com/articles/mongolab
+
+mlab database dashboard - https://www.mlab.com/databases/heroku_jnccm4lq#collections
