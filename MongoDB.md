@@ -35,6 +35,11 @@ To update a specific field:
 To filter when querying:
 
     db.users.find({"username":"a"}, {"stocks_owned.FB" : 1, _id : 0})
+
+View roles:
+
+    db.getRoles()
+
 #Useful Links
 http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/ - installing MongoDB <br>
 https://api.mongodb.org/python/current/tutorial.html - basic tutorial for using MongoDB/PyMongo <br>
