@@ -3,3 +3,5 @@ We want to get historical stock data of all the symbols that we support (NASDAQ 
 May be able to call yahoo or nasdaq but would have to reverse engineer the call if it's not public, or automate the download of the files and save the data locally (on the server as a txt file):
 * http://finance.yahoo.com/q/hp?s=AMZN+Historical+Prices
 * http://www.nasdaq.com/symbol/amzn/historical
+
+This shows how to call yahoo to download stock info: http://stackoverflow.com/questions/754593/source-of-historical-stock-data
