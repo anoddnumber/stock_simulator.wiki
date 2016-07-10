@@ -14,27 +14,27 @@ To see what databases exist:
 
     show dbs
 
-To see all information in the users collection
+To see all information in the user collection
 
-    db.users.find()
+    db.user.find()
 
 More information in the Useful Links section below about mongo shell help.
 
-To delete all documents in a collection (in this case the collection is 'users'):
+To delete all documents in a collection (in this case the collection is 'user'):
 
-    db.users.remove({})
+    db.user.remove({})
 
-To update all documents in a collection (in this case, we update all documents in the users collection to have a property called cash with value 50000):
+To update all documents in a collection (in this case, we update all documents in the user collection to have a property called cash with value 50000):
 
-    db.users.find().forEach(function(item){db.users.update({_id: item._id}, {$set: { cash: 50000 }}) })
+    db.user.find().forEach(function(item){db.user.update({_id: item._id}, {$set: { cash: 50000 }}) })
 
 To update a specific field:
 
-    db.users.update({"username" : "z"}, {$set: { "stocks_owned.AMZN" : { "670_02" : 4 }}})
+    db.user.update({"username" : "z"}, {$set: { "stocks_owned.AMZN" : { "670_02" : 4 }}})
 
 To filter when querying:
 
-    db.users.find({"username":"a"}, {"stocks_owned.FB" : 1, _id : 0})
+    db.user.find({"username":"a"}, {"stocks_owned.FB" : 1, _id : 0})
 
 View roles:
 
