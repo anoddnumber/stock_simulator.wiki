@@ -47,6 +47,12 @@ Create a role:
 Grant a role:
 
     db.runCommand({grantRolesToUser: "heroku_jnccm4lq", roles: [{role: "readWriteUser", db: "heroku_jnccm4lq"}]})
+
+Find the collection where the username is "two" and return only the cash document. Note that _id will be automatically included unless you use _id:0
+
+    db.user.find({"username":"two"}, {cash:1, _id:0})
+
+
 #Useful Links
 http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/ - installing MongoDB <br>
 https://api.mongodb.org/python/current/tutorial.html - basic tutorial for using MongoDB/PyMongo <br>
