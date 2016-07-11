@@ -8,7 +8,7 @@ Open command prompt > cd [directory path] > python simulator.py <br>
 (cd C:\Users\awong\Desktop\Projects\simulator2\stock_simulator) <br>
 (cd C:\Users\awong\Documents\workspace\stock_simulator) <br>
 
-Open web browser > https://localhost:5000
+Open web browser > http://localhost:5000
 
 *Refresh page to see new changes made
 
