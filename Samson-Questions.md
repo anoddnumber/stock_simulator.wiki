@@ -17,4 +17,5 @@ What is a route?
 
 #Python#
 What are magic methods?
+
 What is a decorator?
