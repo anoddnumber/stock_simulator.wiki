@@ -1,4 +1,7 @@
-#HTML#
+Here is a URL's structure: 
+
+![URL Structure](https://staticapps.org/articles/images/url-anatomy.svg)
+
 
 #CSS#
 
