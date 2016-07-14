@@ -1,15 +1,19 @@
-HTML
+#HTML#
 
-CSS
+#CSS#
 
-Javascript
+#Javascript#
 
-Flask
+#Flask#
+What is a route?
 
-Jinja2
+#Jinja2#
 
-MongoDB
+#MongoDB#
 
-Heroku
+#Heroku#
 
-Bootstrap
+#Bootstrap#
+
+#Python#
+What are magic methods?
