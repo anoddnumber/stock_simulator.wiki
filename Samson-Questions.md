@@ -4,6 +4,10 @@ Here is a URL's structure:
 
 #HTML#
 What do meta tags do?
+> The meta tag is used to store any sort of metadata that the HTML document may want to refer to later on. The tag does not display anything for the user to see but is typically used by machines to understand the page better (for example, search engines or javascript may read and make use of the meta tags). 
+
+Resources:
+http://www.w3schools.com/tags/tag_meta.asp
 
 #CSS#
 
