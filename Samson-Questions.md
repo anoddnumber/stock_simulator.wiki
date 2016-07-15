@@ -17,7 +17,11 @@ What are data attributes?
 > HTML data attributes are attributes that start with "data-". They allow us to store any sort of extra information we want in an HTML element. We can retrieve the data through Javascript by first retrieving the element, then accessing the attribute, an example would be:
 
     var variable = document.getElementById('some_id');
-    variable.dataset.columns (where columns is the attribute name after the "data-")
+    variable.dataset.columns (where columns is the attribute name after the "data-");
+
+> or with Jquery:
+
+    $('selector').data().attribute_name;
 
 > You can also access it through CSS:
 
