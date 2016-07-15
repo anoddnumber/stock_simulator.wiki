@@ -12,7 +12,17 @@ What do meta tags do?
 #Flask#
 What is a route?
 
-> A route is a mapping from a URL to the code responsible for generating the associated HTML. In Flask, you can map a URL to a method by using @app.route(), for example @app.route('/') or @app.route("/stock/<symbol>", methods=['GET']) (which also specifies the type of HTTP request it expects, which is a GET request in this case). Alternatively, you can use the add_url_rule(rule, endpoint=None, view_func=None, **options) method, which is what app.route actually calls internally.
+> A route is a mapping from a URL to the code responsible for generating the associated HTML. In Flask, you can map a URL to a method by using @app.route(), for example 
+
+    @app.route('/') 
+
+> or 
+
+    @app.route("/stock/<symbol>", methods=['GET']) 
+
+> (which also specifies the type of HTTP request it expects, which is a GET request in this case). 
+
+> Alternatively, you can use the add_url_rule(rule, endpoint=None, view_func=None, **options) method, which is what app.route actually calls internally.
 
 Resources: 
 
