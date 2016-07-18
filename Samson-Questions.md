@@ -61,10 +61,14 @@ http://flask.pocoo.org/docs/0.11/api/#flask.Flask.add_url_rule
 
 What does the app object do?
 
-> The app object (aka Application Object) implements a Web Server Gateway Interface (WSGI) application. This object is the central object of the web application - it is where you would register view functions, URL rules, template configuration, etc.
+> The app object (aka Application Object) implements a Web Server Gateway Interface (WSGI) application. This object is the central object of the web application - it is where you would register view functions, URL rules, template configuration, etc. 
 
 Resources:
 http://flask.pocoo.org/docs/0.11/api/
+
+***
+
+What is the application context?
 
 #Jinja2#
 
