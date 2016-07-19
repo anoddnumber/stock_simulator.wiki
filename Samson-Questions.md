@@ -7,7 +7,7 @@ What do meta tags do?
 > The meta tag is used to store any sort of metadata that the HTML document may want to refer to later on. The tag does not display anything for the user to see but is typically used by machines to understand the page better (for example, search engines or javascript may read and make use of the meta tags). 
 
 Resources:
-http://www.w3schools.com/tags/tag_meta.asp
+* http://www.w3schools.com/tags/tag_meta.asp
 
 
 ***
@@ -53,9 +53,9 @@ What is a route?
 
 Resources: 
 
-https://jeffknupp.com/blog/2014/03/03/what-is-a-web-framework/
-http://flask.pocoo.org/docs/0.11/quickstart/#routing
-http://flask.pocoo.org/docs/0.11/api/#flask.Flask.add_url_rule
+* https://jeffknupp.com/blog/2014/03/03/what-is-a-web-framework/
+* http://flask.pocoo.org/docs/0.11/quickstart/#routing
+* http://flask.pocoo.org/docs/0.11/api/#flask.Flask.add_url_rule
 
 ***
 
@@ -64,7 +64,7 @@ What does the app object do?
 > The app object (aka Application Object) implements a Web Server Gateway Interface (WSGI) application. This object is the central object of the web application - it is where you would register view functions, URL rules, template configuration, etc. 
 
 Resources:
-http://flask.pocoo.org/docs/0.11/api/
+* http://flask.pocoo.org/docs/0.11/api/
 
 ***
 
