@@ -80,6 +80,14 @@ What is the application context?
 
 #Python#
 What are magic methods?
+> Magic methods are methods starting and ending with two underscores (for example, __init__). These methods are behind the scene methods that are called when certain events or operators are used with the object (__init__ is called when an object is instantiated, __add__ is called when using the + operator, etc). These methods can be overridden to change an object's behavior.
+
+Resources:
+
+* http://www.python-course.eu/python3_magic_methods.php
+* http://www.rafekettler.com/magicmethods.html
+
+***
 
 What is a decorator?
 
