@@ -83,13 +83,33 @@ What are magic methods?
 > Magic methods are methods starting and ending with two underscores (for example, __init__). These methods are behind the scene methods that are called when certain events or operators are used with the object (__init__ is called when an object is instantiated, __add__ is called when using the + operator, etc). These methods can be overridden to change an object's behavior.
 
 Resources:
-
 * http://www.python-course.eu/python3_magic_methods.php
 * http://www.rafekettler.com/magicmethods.html
 
 ***
 
 What is a decorator?
+> A decorator looks something like this:
+
+    @decorator_name
+    def some_method():
+        return something
+
+> A decorator allows a programmer to alter the functionality of a method without needing to create a subclass or modify the method's source code. The key thing to realize in order to understand decorators is that a method can be passed around as objects in Python (since they are objects). By putting the decorator above a method, it is equivalent to calling the decorator method with the below method as the argument. For the above example, it is equivalent to the following:
+
+    decorator_name(some_method)
+
+> The decorator function can look something like this:
+
+    def decorator_name(func):
+        if condition:
+            return different_func
+        else:
+            return func
+
+Resources:
+* http://thecodeship.com/patterns/guide-to-python-function-decorators/
+* https://wiki.python.org/moin/PythonDecorators
 
 What do __init__.py files do?
 
