@@ -69,6 +69,11 @@ Resources:
 ***
 
 What is the application context?
+> The application context is a way to get access and manipulate the current application's data. The main motivation behind the existence of an application context is that Flask can be running multiple applications on the same Python process. Without an application context, the programmer would not know which application that is being manipulated.
+
+Resources:
+* http://stackoverflow.com/questions/20036520/what-is-the-purpose-of-flasks-context-stacks
+* http://flask.pocoo.org/docs/0.11/appcontext/
 
 What is the flask.g object?
 
