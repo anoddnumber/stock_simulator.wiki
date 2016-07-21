@@ -70,6 +70,8 @@ Resources:
 
 What is the application context?
 
+What is the flask.g object?
+
 #Jinja2#
 
 #MongoDB#
