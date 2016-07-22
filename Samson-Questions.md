@@ -124,7 +124,10 @@ Resources:
 * http://thecodeship.com/patterns/guide-to-python-function-decorators/
 * https://wiki.python.org/moin/PythonDecorators
 
+***
+
 What do __init__.py files do?
+> A directory containing __init__.py will be treated as a Python package, otherwise the directory will not be treated as one. In other words, if you want to import files from a directory you made, you need the __init__.py file in that directory.
 
 #Github#
 What is a pull request?
