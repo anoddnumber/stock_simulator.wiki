@@ -75,7 +75,13 @@ Resources:
 * http://stackoverflow.com/questions/20036520/what-is-the-purpose-of-flasks-context-stacks
 * http://flask.pocoo.org/docs/0.11/appcontext/
 
+***
+
 What is the flask.g object?
+> It's a special Flask object that allows you to store anything you want on it which will only be valid for a particular request. This means that data stored into flask.g by different requests won't interfere with each other.
+
+Resources:
+* http://flask.pocoo.org/docs/0.10/api/#flask.g
 
 #Jinja2#
 
