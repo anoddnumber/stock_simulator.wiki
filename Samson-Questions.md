@@ -131,6 +131,10 @@ What do __init__.py files do?
 
 #Github#
 What is a pull request?
+> A pull request is a way to tell the owner of a project about changes you made to their project. The changes can be reviewed by an owner and then merged into the project. Any additional commits to the branch which the pull request was created from will be reflected in the pull request, which makes adding additional fixes easy.
+
+Resources:
+* https://help.github.com/articles/using-pull-requests/
 
 #Project#
 What encryption cipher is used to encrypt user passwords?
