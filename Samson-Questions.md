@@ -35,6 +35,7 @@ https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_data_attributes
 #CSS#
 
 #Javascript#
+AJAX Post vs HTML forms?
 
 #Flask#
 What is a route?
