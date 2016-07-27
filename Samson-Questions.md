@@ -36,6 +36,7 @@ https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_data_attributes
 
 #Javascript#
 AJAX Post vs HTML forms?
+> AJAX Posts will simply return you the data you want without a page reload (but you can make the page reload if you want in the callback functions). AJAX may be more difficult to maintain than simple HTML forms.
 
 #Flask#
 What is a route?
