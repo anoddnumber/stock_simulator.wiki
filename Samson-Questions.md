@@ -131,6 +131,10 @@ Resources:
 What do __init__.py files do?
 > A directory containing __init__.py will be treated as a Python package, otherwise the directory will not be treated as one. In other words, if you want to import files from a directory you made, you need the __init__.py file in that directory.
 
+***
+
+What does the "with" keyword do?
+
 #Github#
 What is a pull request?
 > A pull request is a way to tell the owner of a project about changes you made to their project. The changes can be reviewed by an owner and then merged into the project. Any additional commits to the branch which the pull request was created from will be reflected in the pull request, which makes adding additional fixes easy.
