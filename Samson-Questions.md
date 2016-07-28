@@ -135,6 +135,24 @@ What do __init__.py files do?
 
 What does the "with" keyword do?
 
+***
+
+What are tuples?
+> A tuple is an immutable collection of data. The syntax looks something like this:
+
+    (element1, element2, element3)
+
+> Tuples are typically used to pack and unpack values together easily/conveniently. For example:
+
+    a = ('str1', 'str2')
+    var1, var2 = a
+
+> The first statement assigns a to a tuple (the parentheses are actually optional) and the second statement unpacks the tuple and assigns var1 to 'str1' and var2 to 'str2'
+
+Resources
+* http://www.tutorialspoint.com/python/python_tuples.htm
+* https://docs.python.org/3/tutorial/datastructures.html
+
 #Github#
 What is a pull request?
 > A pull request is a way to tell the owner of a project about changes you made to their project. The changes can be reviewed by an owner and then merged into the project. Any additional commits to the branch which the pull request was created from will be reflected in the pull request, which makes adding additional fixes easy.
