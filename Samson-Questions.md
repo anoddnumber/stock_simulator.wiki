@@ -170,4 +170,8 @@ What encryption cipher is used to encrypt user passwords?
 
     app.config['SECURITY_PASSWORD_HASH'] = 'sha512_crypt'
 
+***
+
+How do users stay logged in? (authentication token/cookies/query string parameter?)
+
 #Unix/Linux#
