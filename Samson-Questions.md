@@ -162,5 +162,8 @@ Resources:
 
 #Project#
 What encryption cipher is used to encrypt user passwords?
+> We currently (as of 7/28/2016) use SHA-512. It isn't a particularly strong cipher and we may need to change it later (we would need to investigate other Flask-Security options). This is where we set it in the code:
+
+    app.config['SECURITY_PASSWORD_HASH'] = 'sha512_crypt'
 
 #Unix/Linux#
