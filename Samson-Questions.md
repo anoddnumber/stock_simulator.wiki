@@ -85,6 +85,10 @@ What is the flask.g object?
 Resources:
 * http://flask.pocoo.org/docs/0.10/api/#flask.g
 
+***
+
+What are flask signals?
+
 #Jinja2#
 
 #MongoDB#
