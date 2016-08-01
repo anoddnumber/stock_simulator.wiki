@@ -149,6 +149,14 @@ What does the "with" keyword do?
 
 ***
 
+What does the "yield" keyword do?
+
+***
+
+What are **kwargs?
+
+***
+
 What are tuples?
 > A tuple is an immutable collection of data. The syntax looks something like this:
 
