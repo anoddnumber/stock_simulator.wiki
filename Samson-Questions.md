@@ -97,6 +97,10 @@ What are flask signals?
 Resources:
 * http://flask.pocoo.org/docs/0.11/signals/
 
+***
+
+What are flashes?
+
 #Jinja2#
 
 #MongoDB#
