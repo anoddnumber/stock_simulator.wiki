@@ -92,6 +92,10 @@ Resources:
 ***
 
 What are flask signals?
+> Signals are a way to notify subscribers of an event. By subscribing to an event, you can attach a function that will be called when that signal is fired.
+
+Resources:
+* http://flask.pocoo.org/docs/0.11/signals/
 
 #Jinja2#
 
