@@ -103,6 +103,10 @@ What are flashes?
 
 ##Flask-Security##
 What is a context-processor and what does @security.context_processor do?
+> A context-processor is a way to provide a variable/value that can be used in a template. You can even make functions available in templates too. More specifically, a context-processor is a function that returns a dictionary specifying what keys/values should be passed to the template.
+
+Resources:
+* http://flask.pocoo.org/docs/0.11/templating/#context-processors
 
 #Jinja2#
 
