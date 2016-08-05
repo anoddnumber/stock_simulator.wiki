@@ -101,6 +101,9 @@ Resources:
 
 What are flashes?
 
+##Flask-Security##
+What is a context-processor and what does @security.context_processor do?
+
 #Jinja2#
 
 #MongoDB#
