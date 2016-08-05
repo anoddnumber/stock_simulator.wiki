@@ -109,6 +109,11 @@ Resources:
 * http://flask.pocoo.org/docs/0.11/templating/#context-processors
 * https://pythonhosted.org/Flask-Security/customizing.html
 
+***
+
+What are blueprints and how does Flask-Security use them?
+
+
 #Jinja2#
 
 #MongoDB#
