@@ -164,6 +164,14 @@ What do __init__.py files do?
 ***
 
 What does the "with" keyword do?
+> The "with" keyword makes it easier to write code that typically requires setup and teardown/clean up (syntactic sugar). By using "with", we are calling the __enter__ method before handling code block within the "with" statement. When the block exists, the __exit__ method is called (even when there is an exception). A common usage of the "with" keyword is when dealing with files:
+
+    with open('/path/to/file', 'r') as f:
+        read_data = f.read()
+
+Resources
+* http://preshing.com/20110920/the-python-with-statement-by-example/
+* https://docs.python.org/2/reference/compound_stmts.html#the-with-statement
 
 ***
 
