@@ -217,3 +217,5 @@ What encryption cipher is used to encrypt user passwords?
 How do users stay logged in? (authentication token/cookies/query string parameter?)
 
 #Unix/Linux#
+#Stocks#
+What is dividend yield?
