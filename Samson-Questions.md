@@ -176,6 +176,11 @@ Resources
 ***
 
 What does the "yield" keyword do?
+> The "yield" keyword is used only in generator functions and acts similarly to a return statement. A generator produces values on the fly and so does not store any values in memory. By using "yield", a generator will return the next value a generator function would produce while retaining the state of the generator. This allows the generator to know what value to produce the next time it is called.
+
+Resources:
+* http://stackoverflow.com/questions/231767/what-does-the-yield-keyword-do-in-python
+* https://docs.python.org/2/reference/simple_stmts.html#the-yield-statement
 
 ***
 
