@@ -132,6 +132,10 @@ What is BSON?
 
 How can you view the indexes of a collection?
 
+***
+
+How can you extract the time out of _id?
+
 #Heroku#
 
 #Bootstrap#
