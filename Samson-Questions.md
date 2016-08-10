@@ -128,6 +128,10 @@ What is _id?
 
 What is BSON?
 
+***
+
+How can you view the indexes of a collection?
+
 #Heroku#
 
 #Bootstrap#
