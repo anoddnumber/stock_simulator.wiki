@@ -202,6 +202,11 @@ Resources:
 ***
 
 What are **kwargs?
+> kwargs stands for keyword arguments. It lets you pass in a dictionary (key value pairs) to a function. The ** unpacks dictionaries. You can pass in key value pairs by itself (i.e. somefunc(key1=value1, key2=value2)) or construct a dictionary first then pass it in (i.e. kwargs = {key1=value1, key2=value2} somefunc(**kwargs)). Also, note that kwargs is just a standard name for the keyword arguments, any other name can be used but kwargs is used by convention.
+
+Resources:
+* http://stackoverflow.com/questions/1769403/understanding-kwargs-in-python
+* https://docs.python.org/3/tutorial/controlflow.html#keyword-arguments
 
 ***
 
