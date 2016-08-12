@@ -34,6 +34,10 @@ https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_data_attributes
 
 #CSS#
 What is the "em" unit?
+> It is pretty much the same as percentage when it comes to text size - think of it as the "base text size".
+
+Resources:
+* CSS3 The Missing Manual (book)
 
 #Javascript#
 AJAX Post vs HTML forms?
