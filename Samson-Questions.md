@@ -46,10 +46,13 @@ AJAX Post vs HTML forms?
 ***
 
 What do href="#" and href="javscript:void(0);" mean?
-> "#" is the anchor tag that will scroll the page to the HTML element with that particular ID. When written by itself, it will scroll to the top of the page.
+> "#" is the anchor tag that will scroll the page to the HTML element with that particular ID. When written by itself, it will scroll to the top of the page. javascript:void(0) will always return undefined (which is what the void operator does) which makes the browser stay on the same page. This allows developers to put placeholder links on a webpage which they can later bind to other events using javascript.
 
 Resources:
 * http://stackoverflow.com/questions/4855168/what-is-href-and-why-is-it-used
+* http://stackoverflow.com/questions/1291942/what-does-javascriptvoid0-mean
+* http://stackoverflow.com/questions/7452341/what-does-void-0-mean
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/void
 
 #Flask#
 What is a route?
