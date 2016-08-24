@@ -46,6 +46,10 @@ AJAX Post vs HTML forms?
 ***
 
 What do href="#" and href="javscript:void(0);" mean?
+> "#" is the anchor tag that will scroll the page to the HTML element with that particular ID. When written by itself, it will scroll to the top of the page.
+
+Resources:
+* http://stackoverflow.com/questions/4855168/what-is-href-and-why-is-it-used
 
 #Flask#
 What is a route?
