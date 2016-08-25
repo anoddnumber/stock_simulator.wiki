@@ -134,6 +134,11 @@ What are blueprints and how does Flask-Security use them?
 
 #MongoDB#
 What is _id?
+> _id is the default primary key in MongoDB collections. It is an ObjectId and cannot be deleted.
+
+Resources:
+* https://docs.mongodb.com/manual/indexes/#default-id-index
+* https://docs.mongodb.com/manual/reference/method/ObjectId/
 
 ***
 
