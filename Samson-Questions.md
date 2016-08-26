@@ -143,6 +143,11 @@ Resources:
 ***
 
 What is BSON?
+> BSON is short for binary JSON. It is a data format designed to be lightweight, easily traversable, and efficient. This is the format that MongoDB stores documents.
+
+Resources:
+* https://www.mongodb.com/json-and-bson
+* http://bsonspec.org/
 
 ***
 
