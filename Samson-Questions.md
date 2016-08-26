@@ -152,7 +152,11 @@ Resources:
 ***
 
 How can you view the indexes of a collection?
+> Use the getIndexes() method on a collection. Currently, indexes cannot be modified and must be deleted/recreated. Therefore, it is impossible to change the default primary key/index (_id) because you are not allowed to delete it.
 
+Resources:
+* https://docs.mongodb.com/manual/tutorial/manage-indexes/
+* https://teamtreehouse.com/community/why-is-one-id-and-the-other-id
 ***
 
 How can you extract the time out of _id?
