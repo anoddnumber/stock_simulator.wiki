@@ -283,6 +283,10 @@ What is dividend yield?
 
 ***
 
-Why are there after hours trading?
+Why are there after hours trading/extended hours?
+> These extra hours are used by investors to put in trades after viewing earnings reports. They exist because there is enough demand during those times (7-9:30 AM and 4-6:30 PM EST). They did not exist before since stocks were not traded electronically until relatively recently.
+
+Resources:
+* https://www.reddit.com/r/investing/comments/17e7ly/why_is_there_after_hours_trading/
 
 #MongoEngine#
