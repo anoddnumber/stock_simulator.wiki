@@ -290,3 +290,13 @@ Resources:
 * https://www.reddit.com/r/investing/comments/17e7ly/why_is_there_after_hours_trading/
 
 #MongoEngine#
+#Chrome Dev Tools#
+What can the Network Panel do?
+
+Resources:
+* https://developers.google.com/web/tools/chrome-devtools/profile/network-performance/resource-loading#view-network-timing-details-for-a-specific-resource
+
+***
+
+General Resources:
+* https://developers.google.com/web/tools/chrome-devtools/?hl=en
