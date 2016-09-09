@@ -116,6 +116,11 @@ What are flashes?
 ***
 
 What is the static directory for? What type of directory hierarchy does Flask expect?
+> The purpose of the static directory is to put static files (i.e. Javascript, CSS, images, etc). After looking in the code, I found that when initializing the Flask object, you specify the static_url_path and the static_folder parameters. By specifying these two parameters, you can customize where Flask looks for your static directory. Furthermore, Flask will create a route like so:
+
+    self.add_url_rule(self.static_url_path + '/<path:filename>', endpoint='static', view_func=self.send_static_file)
+
+> which allows the web application to send GET requests to the static files. Without this route, none of the files in the static directory will be able to be retrieved. A side effect of this is that every file in the static directory will be able to be fetched by the end user if they know the name of the file.
 
 Resources:
 * http://exploreflask.com/en/latest/static.html
