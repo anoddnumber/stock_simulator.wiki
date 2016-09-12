@@ -125,6 +125,13 @@ What is the static directory for? What type of directory hierarchy does Flask ex
 Resources:
 * http://exploreflask.com/en/latest/static.html
 
+What are blueprints?
+> A blueprint is "a set of operations which can be registered on an application". In other words, a blueprint can register multiple routes to itself that contains a collection of static files, templates, etc and be registered to multiple applications.
+
+Resources:
+* http://flask.pocoo.org/docs/0.11/blueprints/
+* http://exploreflask.com/en/latest/blueprints.html
+
 ##Flask-Security##
 What is a context-processor and what does @security.context_processor do?
 > A context-processor is a way to provide a variable/value that can be used in a template - this is not specific to Flask-Security but is a Flask concept. You can even make functions available in templates too. More specifically, a context-processor is a function that returns a dictionary specifying what keys/values should be passed to the template. @security.context_processor is a way to provide new values to all Flask-Security specific views. Flask-Security also provides view specific context processors.
@@ -132,11 +139,6 @@ What is a context-processor and what does @security.context_processor do?
 Resources:
 * http://flask.pocoo.org/docs/0.11/templating/#context-processors
 * https://pythonhosted.org/Flask-Security/customizing.html
-
-***
-
-What are blueprints and how does Flask-Security use them?
-
 
 #Jinja2#
 
