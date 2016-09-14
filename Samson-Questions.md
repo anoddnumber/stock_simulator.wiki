@@ -125,6 +125,8 @@ What is the static directory for? What type of directory hierarchy does Flask ex
 Resources:
 * http://exploreflask.com/en/latest/static.html
 
+***
+
 What are blueprints?
 > A blueprint is "a set of operations which can be registered on an application". In other words, a blueprint can register multiple routes to itself that contains a collection of static files, templates, etc and be registered to multiple applications.
 
@@ -298,6 +300,15 @@ Why are there after hours trading/extended hours?
 
 Resources:
 * https://www.reddit.com/r/investing/comments/17e7ly/why_is_there_after_hours_trading/
+
+***
+
+What is Market Capitalization?
+
+***
+
+What is Price to Earnings ratio?
+
 
 #MongoEngine#
 #Chrome Dev Tools#
