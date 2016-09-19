@@ -321,3 +321,9 @@ Resources:
 
 General Resources:
 * https://developers.google.com/web/tools/chrome-devtools/?hl=en
+
+#AMCharts#
+
+General Resources:
+* http://docs.amcharts.com/3/
+* https://www.amcharts.com/knowledge-base/
