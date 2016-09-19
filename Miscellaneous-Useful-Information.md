@@ -8,3 +8,9 @@ http://dev.markitondemand.com/MODApis/ - possibly a better solution to get stock
 
 
 pip on Windows: python -m pip
+
+
+<br>
+Page insights can help optimize our web pages!
+
+https://developers.google.com/speed/pagespeed/insights/?url=https%3A%2F%2Finfinite-springs-69471.herokuapp.com%2F
