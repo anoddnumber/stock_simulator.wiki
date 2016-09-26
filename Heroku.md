@@ -8,3 +8,5 @@ mlab setup - https://devcenter.heroku.com/articles/mongolab
 mlab database dashboard - https://www.mlab.com/databases/heroku_jnccm4lq#collections
 
 To view logs, use heroku logs -t (-t is for --tail to continuously view logs) inside the app folder (/Users/samsonwong/Documents/work/workspace/stock_simulator).
+
+To connect to the mLab database: mongo ds021751.mlab.com:21751/heroku_jnccm4lq -u <dbuser> -p <dbpassword>
