@@ -290,6 +290,26 @@ What encryption cipher is used to encrypt user passwords?
 How do users stay logged in? (authentication token/cookies/query string parameter?)
 
 #Unix/Linux#
+How do man pages work?
+> Many commands, config files, and daemons have man pages for them. They're typically located in /usr/share/man. You can use the whereis command to find the location of manpages. man -k or the apropros command can let you search all the man pages for a string. The whatis command will give you a description of a man page. There are 9 sections of man pages listed below:
+
+* 1 Executable programs or shell commands
+* 2 System calls (functions provided by the kernel)
+* 3 Library calls (functions within program libraries)
+* 4 Special files (usually found in /dev)
+* 5 File formats and conventions eg /etc/passwd
+* 6 Games
+* 7 Miscellaneous (including macro packages and conventions), e.g. man(7)
+* 8 System administration commands (usually only for root)
+* 9 Kernel routines [Non standard]
+
+> Man pages will only show the first section that it sees first. By default, the sections are searched as follow: "1 n l 8 3 2 3posix 3pm 3perl 5 4 9 6 7" (from man's man page). By using man {page_num} {command} you can view a particular man page section.
+
+
+Resources:
+* http://linux-training.be/linuxfun.pdf
+* http://unix.stackexchange.com/questions/204501/what-are-the-n-l-3pm-sections-of-the-manual-for
+
 #Stocks#
 What is dividend yield?
 
