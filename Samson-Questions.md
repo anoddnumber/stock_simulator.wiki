@@ -333,6 +333,10 @@ What is a Here String?
 Resources:
 * http://www.tldp.org/LDP/abs/html/x17837.html
 
+***
+
+What the difference between command substitution ("$()") and subshell ("()")?
+
 #Stocks#
 What is dividend yield?
 
