@@ -310,6 +310,8 @@ Resources:
 * http://linux-training.be/linuxfun.pdf
 * http://unix.stackexchange.com/questions/204501/what-are-the-n-l-3pm-sections-of-the-manual-for
 
+***
+
 How do you assign the return value of a function in bash to a variable?
 > The exit code/return value of the previous command is always stored in the $? variable. Trying to assign a return value to a variable manually will just assign what the command outputs to standard out instead of the return value. So, you should assign a variable to $? if you want to save the return value. For example:
 
@@ -318,6 +320,18 @@ How do you assign the return value of a function in bash to a variable?
 
 Resources:
 * http://unix.stackexchange.com/questions/207957/assigning-exit-code-to-a-shell-local-variable
+
+***
+
+What is a Here String?
+> A Here String looks like this:
+
+    COMMAND <<< $WORD
+
+> It simply means that $WORD is expanded and fed to the stdin of COMMAND
+
+Resources:
+* http://www.tldp.org/LDP/abs/html/x17837.html
 
 #Stocks#
 What is dividend yield?
