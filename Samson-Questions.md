@@ -310,6 +310,15 @@ Resources:
 * http://linux-training.be/linuxfun.pdf
 * http://unix.stackexchange.com/questions/204501/what-are-the-n-l-3pm-sections-of-the-manual-for
 
+How do you assign the return value of a function in bash to a variable?
+> The exit code/return value of the previous command is always stored in the $? variable. Trying to assign a return value to a variable manually will just assign what the command outputs to standard out instead of the return value. So, you should assign a variable to $? if you want to save the return value. For example:
+
+    $([ 1 -eq 2 ])
+    rtn=$?
+
+Resources:
+* http://unix.stackexchange.com/questions/207957/assigning-exit-code-to-a-shell-local-variable
+
 #Stocks#
 What is dividend yield?
 
