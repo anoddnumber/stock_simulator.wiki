@@ -374,3 +374,9 @@ General Resources:
 General Resources:
 * http://docs.amcharts.com/3/
 * https://www.amcharts.com/knowledge-base/
+
+#DNS#
+What type of DNS Records are there and what's the difference?
+
+Resources:
+* https://pressable.com/blog/2014/12/04/dns-management-basics/
