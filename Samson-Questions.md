@@ -1,6 +1,13 @@
+#URLs/URIs#
 Here is a URL's structure: 
 
 ![URL Structure](https://staticapps.org/articles/images/url-anatomy.svg)
+
+***
+
+What's the difference between a URI and a URL?
+
+Resources:
 
 #HTML#
 What do meta tags do?
