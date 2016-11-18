@@ -392,3 +392,6 @@ How does DNS work?
 Resources:
 * https://pressable.com/blog/2014/12/04/dns-management-basics/
 * http://www.netregistry.com.au/support/understanding-dns/
+
+#Arbitrary Notes#
+The hostname command gives the name of the current host. There are usually 2 forms, the short form (use --short) is typically used but the hostname can be the same as the fully qualified domain name (FQDN), which you can get using --fqdn.
