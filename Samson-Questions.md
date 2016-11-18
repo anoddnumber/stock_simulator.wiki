@@ -378,5 +378,10 @@ General Resources:
 #DNS#
 What type of DNS Records are there and what's the difference?
 
+***
+How does DNS work?
+> First, you have to register your domain at a Domain Registrar. A Domain Registrar contains a mapping from your domain to your nameservers. A nameserver manages DNS records.
+
 Resources:
 * https://pressable.com/blog/2014/12/04/dns-management-basics/
+* http://www.netregistry.com.au/support/understanding-dns/
