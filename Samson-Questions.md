@@ -403,15 +403,11 @@ The hostname command gives the name of the current host. There are usually 2 for
 
 ***
 
-Creating ringtones on iPhone:
+Youtube-dl
 
-1) Download/Convert files to .m4a format
+1) Download a playlist and convert files to an audio format:
 
-You can use smart converter, or if downloading from a site, you can use youtube-dl
-
-Example:
-
-    https://www.youtube.com/playlist?list=PLS2-6qZTlY8MPJge1GnRfNFVCzo3OVd4O
+    youtube-dl --extract-audio --audio-format m4a https://www.youtube.com/playlist?list=PLS2-6qZTlY8MPJge1GnRfNFVCzo3OVd4O
 
 Resources:
-* http://www.pcworld.com/article/156234/Turn_Any_MP3_into_an_iPhone_Ringtone.html
+* https://github.com/rg3/youtube-dl/
