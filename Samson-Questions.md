@@ -400,3 +400,18 @@ Resources:
 
 #Arbitrary Notes#
 The hostname command gives the name of the current host. There are usually 2 forms, the short form (use --short) is typically used but the hostname can be the same as the fully qualified domain name (FQDN), which you can get using --fqdn.
+
+***
+
+Creating ringtones on iPhone:
+
+1) Download/Convert files to .m4a format
+
+You can use smart converter, or if downloading from a site, you can use youtube-dl
+
+Example:
+
+    https://www.youtube.com/playlist?list=PLS2-6qZTlY8MPJge1GnRfNFVCzo3OVd4O
+
+Resources:
+* http://www.pcworld.com/article/156234/Turn_Any_MP3_into_an_iPhone_Ringtone.html
