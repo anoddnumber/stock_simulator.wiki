@@ -411,3 +411,14 @@ Youtube-dl
 
 Resources:
 * https://github.com/rg3/youtube-dl/
+
+***
+
+Chromium in VirtualBox, Ubuntu
+
+Chromium won't render properly unless you add --use-gl=angle to all the Exec lines in /usr/share/applications/chromium-browser.desktop. Or you can start it up via command line:
+
+    google-chrome --use-gl=angle
+
+Resources:
+* http://askubuntu.com/questions/767623/chromium-chrome-is-black-in-ubuntu-16-04
