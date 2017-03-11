@@ -1,7 +1,7 @@
 #URLs/URIs#
 Here is a URL's structure: 
 
-![URL Structure](https://staticapps.org/articles/images/url-anatomy.svg)
+![URL Structure](http://3.bp.blogspot.com/-4ZilHEohMHE/Vpot9PAXBvI/AAAAAAAADE8/_31afn0kcRU/s1600/url-structure-query-parameter-2.jpg)
 
 ***
 
