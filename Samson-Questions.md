@@ -220,7 +220,11 @@ Resources:
 ***
 
 What do __init__.py files do?
-> A directory containing __init__.py will be treated as a Python package, otherwise the directory will not be treated as one. In other words, if you want to import files from a directory you made, you need the __init__.py file in that directory.
+> A directory containing __init__.py will be treated as a Python package, otherwise the directory will not be treated as one. In other words, if you want to import files from a directory you made, you need the __init__.py file in that directory. Moreover, __init__.py can be used as a convenience to import packages to be used by packages in that level or to initialize variables that you can use.
+
+Resources:
+* http://mikegrouchy.com/blog/2012/05/be-pythonic-__init__py.html
+* http://stackoverflow.com/questions/448271/what-is-init-py-for
 
 ***
 
