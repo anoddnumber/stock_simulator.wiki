@@ -1,4 +1,4 @@
-#URLs/URIs#
+# URLs/URIs
 Here is a URL's structure: 
 
 ![URL Structure](http://3.bp.blogspot.com/-4ZilHEohMHE/Vpot9PAXBvI/AAAAAAAADE8/_31afn0kcRU/s1600/url-structure-query-parameter-2.jpg)
@@ -9,7 +9,7 @@ What's the difference between a URI and a URL?
 
 Resources:
 
-#HTML#
+# HTML
 What do meta tags do?
 > The meta tag is used to store any sort of metadata that the HTML document may want to refer to later on. The tag does not display anything for the user to see but is typically used by machines to understand the page better (for example, search engines or javascript may read and make use of the meta tags). 
 
@@ -39,14 +39,14 @@ What are data attributes?
 Resources:
 https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_data_attributes
 
-#CSS#
+# CSS
 What is the "em" unit?
 > It is pretty much the same as percentage when it comes to text size - think of it as the "base text size".
 
 Resources:
 * CSS3 The Missing Manual (book)
 
-#Javascript#
+# Javascript
 AJAX Post vs HTML forms?
 > AJAX Posts will simply return you the data you want without a page reload (but you can make the page reload if you want in the callback functions). AJAX may be more difficult to maintain than simple HTML forms.
 
@@ -61,7 +61,7 @@ Resources:
 * http://stackoverflow.com/questions/7452341/what-does-void-0-mean
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/void
 
-#Flask#
+# Flask
 What is a route?
 
 > A route is a mapping from a URL to the code responsible for generating the associated HTML. In Flask, you can map a URL to a method by using @app.route(), for example 
@@ -141,7 +141,7 @@ Resources:
 * http://flask.pocoo.org/docs/0.11/blueprints/
 * http://exploreflask.com/en/latest/blueprints.html
 
-##Flask-Security##
+## Flask-Security
 What is a context-processor and what does @security.context_processor do?
 > A context-processor is a way to provide a variable/value that can be used in a template - this is not specific to Flask-Security but is a Flask concept. You can even make functions available in templates too. More specifically, a context-processor is a function that returns a dictionary specifying what keys/values should be passed to the template. @security.context_processor is a way to provide new values to all Flask-Security specific views. Flask-Security also provides view specific context processors.
 
@@ -149,9 +149,9 @@ Resources:
 * http://flask.pocoo.org/docs/0.11/templating/#context-processors
 * https://pythonhosted.org/Flask-Security/customizing.html
 
-#Jinja2#
+# Jinja2
 
-#MongoDB#
+# MongoDB
 What is _id?
 > _id is the default primary key in MongoDB collections. It is an ObjectId and cannot be deleted.
 
@@ -180,11 +180,11 @@ Resources:
 
 How can you extract the time out of _id?
 
-#Heroku#
+# Heroku
 
-#Bootstrap#
+# Bootstrap
 
-#Python#
+# Python
 What are magic methods?
 > Magic methods are methods starting and ending with two underscores (for example, __init__). These methods are behind the scene methods that are called when certain events or operators are used with the object (__init__ is called when an object is instantiated, __add__ is called when using the + operator, etc). These methods can be overridden to change an object's behavior.
 
@@ -283,14 +283,14 @@ Resources:
 * http://effbot.org/pyfaq/how-do-i-create-a-pyc-file.htm
 * http://stackoverflow.com/questions/2998215/if-python-is-interpreted-what-are-pyc-files
 
-#Github#
+# Github
 What is a pull request?
 > A pull request is a way to tell the owner of a project about changes you made to their project. The changes can be reviewed by an owner and then merged into the project. Any additional commits to the branch which the pull request was created from will be reflected in the pull request, which makes adding additional fixes easy.
 
 Resources:
 * https://help.github.com/articles/using-pull-requests/
 
-#Project#
+# Project
 What encryption cipher is used to encrypt user passwords?
 > We currently (as of 7/28/2016) use SHA-512. It isn't a particularly strong cipher and we may need to change it later (we would need to investigate other Flask-Security options). This is where we set it in the code:
 
@@ -300,7 +300,7 @@ What encryption cipher is used to encrypt user passwords?
 
 How do users stay logged in? (authentication token/cookies/query string parameter?)
 
-#Unix/Linux#
+# Unix/Linux
 How do man pages work?
 > Many commands, config files, and daemons have man pages for them. They're typically located in /usr/share/man. You can use the whereis command to find the location of manpages. man -k or the apropros command can let you search all the man pages for a string. The whatis command will give you a description of a man page. There are 9 sections of man pages listed below:
 
@@ -353,7 +353,7 @@ What the difference between command substitution ("$()") and subshell ("()")?
 How can you tell the difference between symbolic (soft) links and hard links?
 > Symbolic links will always have 777 permissions (they aren't used for anything). If the file that is pointed to doesn't have 777 permissions, and the file that points to it has 777 permissions, it is a soft link. Otherwise, if both have 777 permissions, it is a bit trickier...(need more research).
 
-#Stocks#
+# Stocks
 What is dividend yield?
 
 ***
@@ -373,8 +373,8 @@ What is Market Capitalization?
 What is Price to Earnings ratio?
 
 
-#MongoEngine#
-#Chrome Dev Tools#
+# MongoEngine
+# Chrome Dev Tools
 What can the Network Panel do?
 
 Resources:
@@ -385,13 +385,13 @@ Resources:
 General Resources:
 * https://developers.google.com/web/tools/chrome-devtools/?hl=en
 
-#AMCharts#
+# AMCharts
 
 General Resources:
 * http://docs.amcharts.com/3/
 * https://www.amcharts.com/knowledge-base/
 
-#DNS#
+# DNS
 What type of DNS Records are there and what's the difference?
 
 ***
@@ -402,7 +402,13 @@ Resources:
 * https://pressable.com/blog/2014/12/04/dns-management-basics/
 * http://www.netregistry.com.au/support/understanding-dns/
 
-#Arbitrary Notes#
+***
+
+# Spring (Java)
+
+***
+
+# Arbitrary Notes
 The hostname command gives the name of the current host. There are usually 2 forms, the short form (use --short) is typically used but the hostname can be the same as the fully qualified domain name (FQDN), which you can get using --fqdn.
 
 ***
