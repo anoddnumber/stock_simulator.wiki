@@ -402,11 +402,27 @@ Resources:
 * https://pressable.com/blog/2014/12/04/dns-management-basics/
 * http://www.netregistry.com.au/support/understanding-dns/
 
-***
-
 # Spring (Java)
 
+What are beans?
+
+A bean is an object that is instantiated, assembled, and otherwise managed by a Spring IoC container. A bean can be any Java object - it is considered a bean as long as it is managed by a Spring IoC container.
+
+Resources:
+* https://www.tutorialspoint.com/spring/spring_bean_definition.htm
+* http://www.journaldev.com/2461/spring-ioc-bean-example-tutorial
+
 ***
+
+What is the Spring IoC (Inversion of Control) container?
+
+Resources:
+* http://www.journaldev.com/2461/spring-ioc-bean-example-tutorial
+
+***
+
+General Spring Resources:
+* http://docs.spring.io/spring/docs/current/spring-framework-reference/html/
 
 # Arbitrary Notes
 The hostname command gives the name of the current host. There are usually 2 forms, the short form (use --short) is typically used but the hostname can be the same as the fully qualified domain name (FQDN), which you can get using --fqdn.
