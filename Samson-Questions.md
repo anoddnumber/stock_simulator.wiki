@@ -402,6 +402,17 @@ Resources:
 * https://pressable.com/blog/2014/12/04/dns-management-basics/
 * http://www.netregistry.com.au/support/understanding-dns/
 
+# Java
+
+What is CLASSPATH?
+> A class path is an environment variable (CLASSPATH) that is like the PATH environment variable. It tells java where to look for classes. The CLASSPATH environment variable only needs to be set when you compile and run java programs via command line. Eclipse and other IDEs have their own way of setting the class path.
+
+What are servlets?
+> Servlets are programs that run on servers.
+
+Resources:
+* http://www.fredosaurus.com/notes-java/background/02programs.html
+
 # Spring (Java)
 
 What are beans?
