@@ -353,7 +353,11 @@ What the difference between command substitution ("$()") and subshell ("()")?
 How can you tell the difference between symbolic (soft) links and hard links?
 > Symbolic links will always have 777 permissions (they aren't used for anything). If the file that is pointed to doesn't have 777 permissions, and the file that points to it has 777 permissions, it is a soft link. Otherwise, if both have 777 permissions, it is a bit trickier...(need more research).
 
-# Stocks
+# Stocks/Economics
+Why do recessions occur and what happens when they occur?
+> A recession is a slow down of economic activity. A "soft" definition of a recession that many use is 2 successive quarters of decreasing Gross Domestic Product (GDP). In other words, people, in general, spend less. This usually results in fewer jobs, more layoffs, and stock prices dropping. Inflation can be a major cause of recessions because it causes prices to increase - making more products and services less available to consumers. Consumers will therefore spend less and the economy will slow down.
+
+***
 What is dividend yield?
 
 ***
