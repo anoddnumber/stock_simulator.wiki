@@ -41,10 +41,11 @@ https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_data_attributes
 
 # CSS
 What is the "em" unit?
-> It is pretty much the same as percentage when it comes to text size - think of it as the "base text size".
+> It is pretty much the same as percentage when it comes to text size - think of it as the "base text size". The current font size is considered 1 em. So if the font size is 16px and something is 10 em, that means it is 160px.
 
 Resources:
 * CSS3 The Missing Manual (book)
+* https://www.sitepoint.com/community/t/what-does-em-mean/3482
 
 # Javascript
 AJAX Post vs HTML forms?
