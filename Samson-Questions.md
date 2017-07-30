@@ -472,3 +472,8 @@ How do you download a website?
     //The -k is needed to convert the links properly
     wget -p -k {website_url}
 
+***
+
+Sed - This is an example to add tags to the front/end of each line, etc
+
+    sed '2,$ s:^:<li>:;2,$ s:$:</li>:;1 s:^:<li>:;1 s/$/<ol style="list-style: lower-alpha;">/' tmp | sed $'$ s:$:\\\n</ol>\\\n</li>:'
