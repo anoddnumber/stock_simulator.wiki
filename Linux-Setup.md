@@ -25,7 +25,10 @@ The /etc/passwd, by default, contains a bunch of users (i.e. root, daemon, bin, 
 
 Notable special users include root (always has UID 0) and nobody (designed to have the least amount of privileges).
 
-> A user can't login unless you create the new user and the user's home directory (/home/{username})
+## Adding users
+
+A user can't login unless you create the new user and the user's home directory (/home/{username}). To create a new user, you will need to add an entry to the /etc/passwd file. You probably don't want to edit it manually, so use the /usr/sbin/useradd executable instead.
+
 > Login shells are shells you need to enter a password for. This includes using su and ssh-ing. Logging into your user account already and then opening a terminal gives you a non-login shell because logging into your account already authenticates you.
   * Login shells execute .bash_profile, .bash_login, and .profile
   * Non-login shells execute .bashrc
