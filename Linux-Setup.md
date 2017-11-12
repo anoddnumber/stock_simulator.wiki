@@ -33,9 +33,9 @@ A user can't login unless you create the new user and the user's home directory 
 
 The /etc/group file contains all the groups on the system. Here are some example lines:
 
-root:*:0:juser
-disk:*:6:juser,beazley
-user:*:1000:
+    root:*:0:juser
+    disk:*:6:juser,beazley
+    user:*:1000:
 
 * It's delimited by colons. Here are the meanings of each field:
   1. The group name
@@ -44,6 +44,22 @@ user:*:1000:
   4. An optional list of users that belong to the group. (note that it does not necessarily contain all the users of the group as the user can have the group specified as their primary group in /etc/passwd but won't show up in /etc/group).
 
 ![](http://images.slideplayer.com/33/10133874/slides/slide_6.jpg)
+
+## /etc/gshadow
+
+Stores passwords for groups (most groups don't have passwords though). Example:
+
+    root:*::
+    daemon:*::
+
+* It's delimited by colons. Here are the meanings of each field:
+  1. The group name
+  2. The group password (hardly used, use * or any other default value. "x" indicates that the password is in the /etc/gshadow file). Special passwords include a leading "!" (Password is locked) and "*" (the group cannot be logged into by non-members).
+  3. An optional list of group administrators
+  4. An optional list of users that belong to the group. (same as in /etc/group)
+
+Resources:
+* http://teaching.idallen.com/cst8207/12f/notes/600_users_and_groups.html#groups-the-group-file---etcgroup
 
 # Other
 > Login shells are shells you need to enter a password for. This includes using su and ssh-ing. Logging into your user account already and then opening a terminal gives you a non-login shell because logging into your account already authenticates you.
