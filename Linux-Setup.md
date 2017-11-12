@@ -39,7 +39,7 @@ The /etc/group file contains all the groups on the system. Here are some example
 
 * It's delimited by colons. Here are the meanings of each field:
   1. The group name
-  2. The group password (hardly used, use * or any other default value. "x" indicates that the password is in the /etc/gshadow file)
+  2. The group password (hardly used. "x" indicates that the password is in the /etc/gshadow file)
   3. The group ID
   4. An optional list of users that belong to the group. (note that it does not necessarily contain all the users of the group as the user can have the group specified as their primary group in /etc/passwd but won't show up in /etc/group).
 
@@ -54,7 +54,7 @@ Stores passwords for groups (most groups don't have passwords though). Example:
 
 * It's delimited by colons. Here are the meanings of each field:
   1. The group name
-  2. The group password (hardly used, use * or any other default value. "x" indicates that the password is in the /etc/gshadow file). Special passwords include a leading "!" (Password is locked) and "*" (the group cannot be logged into by non-members).
+  2. The group password. Special passwords include a leading "!" (Password is locked) and "*" (the group cannot be logged into by non-members).
   3. An optional list of group administrators
   4. An optional list of users that belong to the group. (same as in /etc/group)
 
