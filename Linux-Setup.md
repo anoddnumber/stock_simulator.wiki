@@ -29,6 +29,23 @@ Notable special users include root (always has UID 0) and nobody (designed to ha
 
 A user can't login unless you create the new user and the user's home directory (/home/{username}). To create a new user, you will need to add an entry to the /etc/passwd file. You probably don't want to edit it manually, so use the /usr/sbin/useradd executable instead.
 
+# /etc/group
+
+The /etc/group file contains all the groups on the system. Here are some example lines:
+
+root:*:0:juser
+disk:*:6:juser,beazley
+user:*:1000:
+
+* It's delimited by colons. Here are the meanings of each field:
+  1. The group name
+  2. The group password (hardly used, use * or x or any other default value)
+  3. The group ID
+  4. An optional list of users that belong to the group. (note that it does not necessarily contain all the users of the group as the user can have the group specified as their primary group in /etc/passwd but won't show up in /etc/group).
+
+![](http://images.slideplayer.com/33/10133874/slides/slide_6.jpg)
+
+# Other
 > Login shells are shells you need to enter a password for. This includes using su and ssh-ing. Logging into your user account already and then opening a terminal gives you a non-login shell because logging into your account already authenticates you.
   * Login shells execute .bash_profile, .bash_login, and .profile
   * Non-login shells execute .bashrc
@@ -37,3 +54,4 @@ A user can't login unless you create the new user and the user's home directory 
     
     chsh -s /usr/bin/zsh
 
+* files ending with a dash (i.e. /etc/passwd- are backups of the file)
