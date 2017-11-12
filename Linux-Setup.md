@@ -87,6 +87,17 @@ Stores passwords for groups (most groups don't have passwords though). Example:
 Resources:
 * http://teaching.idallen.com/cst8207/12f/notes/600_users_and_groups.html#groups-the-group-file---etcgroup
 
+## Adding, Removing, and Modifying Groups
+
+To modify a group, you will need to modify the /etc/group file. You probably don't want to edit it manually, so use tools given to you by linux instead.
+
+These include the following (located in /usr/sbin):
+* groupadd - adds a group
+* groupdel - removes a group
+* groupmod - modify the group ID or name of the group
+* gpasswd - add and delete group members, set group administrators
+* groups - show all groups a user is in
+
 # Other
 > Login shells are shells you need to enter a password for. This includes using su and ssh-ing. Logging into your user account already and then opening a terminal gives you a non-login shell because logging into your account already authenticates you.
   * Login shells execute .bash_profile, .bash_login, and .profile
