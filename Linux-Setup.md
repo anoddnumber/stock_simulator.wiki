@@ -33,7 +33,7 @@ Contains encrypted user passwords. Example:
 * It's delimited by colons. Here are the meanings of each field:
   1. The user's login name
   2. The user's encrypted password
-  3. The number of days since the password last changed
+  3. The number of days (since January 1, 1970) since the password was last changed.
   4. The number of days before the password is allowed to change (0 means anytime)
   5. The number of days until the password must be changed
   6. The number of days to warn a user of an expiring password
