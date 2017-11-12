@@ -98,6 +98,14 @@ These include the following (located in /usr/sbin):
 * gpasswd - add and delete group members, set group administrators
 * groups - show all groups a user is in
 
+# Shell Prompt
+
+I added the following to my ~/.zshrc file to make the prompt show up on the left and right sides.
+
+    # Find the meanings here: https://www-s.acm.illinois.edu/workshops/zsh/prompt/escapes.html
+    export PS1='%n@%m:%# ' # left hand side prompt
+    export RPROMPT='%d' # right hand side prompt
+
 # ls
 Located in /bin - colors are off by default. I created an alias for it (alias ls='ls --color').
 The default colors are pretty good, however you can change them by modifying the LS_COLORS environment variable.
