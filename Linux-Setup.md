@@ -25,9 +25,16 @@ The /etc/passwd, by default, contains a bunch of users (i.e. root, daemon, bin, 
 
 Notable special users include root (always has UID 0) and nobody (designed to have the least amount of privileges).
 
-## Adding users
+## Adding, Removing, and Modifying users
 
-A user can't login unless you create the new user and the user's home directory (/home/{username}). To create a new user, you will need to add an entry to the /etc/passwd file. You probably don't want to edit it manually, so use the /usr/sbin/useradd executable instead.
+To modify a user, you will need to modify the /etc/passwd file. You probably don't want to edit it manually, so use tools given to you by linux instead.
+
+These include the following (located in /usr/sbin):
+* useradd - adds a user
+* userdel - removes a user
+* usermod - change home directory, probably does other things too
+* chsh - change default shell
+* passwd - change login password
 
 # /etc/group
 
@@ -71,3 +78,4 @@ Resources:
     chsh -s /usr/bin/zsh
 
 * files ending with a dash (i.e. /etc/passwd- are backups of the file)
+* A user can't login unless you create the new user and the user's home directory (/home/{username}).
