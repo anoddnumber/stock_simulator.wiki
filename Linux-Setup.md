@@ -25,6 +25,25 @@ The /etc/passwd, by default, contains a bunch of users (i.e. root, daemon, bin, 
 
 Notable special users include root (always has UID 0) and nobody (designed to have the least amount of privileges).
 
+## /etc/shadow
+Contains encrypted user passwords. Example:
+
+    smithj:Ep6mckrOLChF.:10063:0:99999:7:::
+
+* It's delimited by colons. Here are the meanings of each field:
+  1. The user's login name
+  2. The user's encrypted password
+  3. The number of days since the password last changed
+  4. The number of days before the password is allowed to change (0 means anytime)
+  5. The number of days until the password must be changed
+  6. The number of days to warn a user of an expiring password
+  7. The number of days before the account is disabled after the password expires
+  8. The number of days since January 1, 1970 that an account has been disabled
+  9. Reserved field, possibly for future use.
+
+Resources:
+* http://www.tldp.org/LDP/lame/LAME/linux-admin-made-easy/shadow-file-formats.html
+
 ## Adding, Removing, and Modifying users
 
 To modify a user, you will need to modify the /etc/passwd file. You probably don't want to edit it manually, so use tools given to you by linux instead.
