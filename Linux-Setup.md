@@ -16,7 +16,7 @@
   2. The user's encrypted password - if it says "x", the encrypted password is stored in the shadow file (no read access to normal users). A "*" means the user cannot log in. If it is blank, the user requires no password (bad!).
   3. The user ID (UID)
   4. The user's primary group ID (GID) - it should correspond to a number in /etc/group
-  5. The user's real name / information
+  5. The user's real name / information. This is also referred to as the Gecos field. It's just a string.
   6. The user's home directory
   7. The user's default shell
 
