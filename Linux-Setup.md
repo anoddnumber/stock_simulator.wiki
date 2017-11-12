@@ -1,11 +1,10 @@
 # Kali Linux
-> Debian Based.
+Kali Linux is based on Debian.
 * Uses apt-get as a package manager.
   * Use apt-cache to search for packages.
 
-> A user can't login unless you create the new user and the user's home directory (/home/{username})
-
-> You can see all users on the system in /etc/passwd - here are some sample lines:
+# /etc/passwd
+You can see all users on the system in /etc/passwd - here are some sample lines:
 
     root:x:0:0:Superuser:/root:/bin/sh
     daemon:*:1:1:daemon:/usr/sbin:/bin/sh
@@ -22,6 +21,11 @@
 
 ![](http://www.thetechnicalstuff.com/wp-content/uploads/2012/02/passwd-file.png)
 
+The /etc/passwd, by default, contains a bunch of users (i.e. root, daemon, bin, games, etc). These are all users used by Linux to run processes. Linux does this so it does not have to run the processes as the root user (since running as root for processes that don't need it is a security risk). The idea is to have an account set up for each individual purpose. Some of the accounts probably aren't needed but there isn't much reason to get rid of them. The convention is to have system accounts with UIDs from 0 to 999 (except the "nobody" user). Regular users have UIDs 1000 and above.
+
+Notable special users include root (always has UID 0) and nobody (designed to have the least amount of privileges).
+
+> A user can't login unless you create the new user and the user's home directory (/home/{username})
 > Login shells are shells you need to enter a password for. This includes using su and ssh-ing. Logging into your user account already and then opening a terminal gives you a non-login shell because logging into your account already authenticates you.
   * Login shells execute .bash_profile, .bash_login, and .profile
   * Non-login shells execute .bashrc
