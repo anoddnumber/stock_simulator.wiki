@@ -98,6 +98,10 @@ These include the following (located in /usr/sbin):
 * gpasswd - add and delete group members, set group administrators
 * groups - show all groups a user is in
 
+# ls
+Located in /bin - colors are off by default. I created an alias for it (alias ls='ls --color').
+The default colors are pretty good, however you can change them by modifying the LS_COLORS environment variable.
+
 # Other
 > Login shells are shells you need to enter a password for. This includes using su and ssh-ing. Logging into your user account already and then opening a terminal gives you a non-login shell because logging into your account already authenticates you.
   * Login shells execute .bash_profile, .bash_login, and .profile
