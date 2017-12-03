@@ -30,6 +30,8 @@ Kali Linux is based on Debian.
     * This helped fix the issue: https://wiki.archlinux.org/index.php/nouveau#Flat_Panel_Table_Invalid
     * I just added modprobe.blacklist=nouveau to the kernel options. I did this by pressing "e" on the menu and the line beginning with "linux" I added modprobe.blacklist=nouveau to the end.
     * I followed the instructions here https://wiki.archlinux.org/index.php/Kernel_parameters#GRUB to make modprobe.blacklist=nouveau permanent
+* I got the wifi working (after installing Kali, there was no problem entering the WiFi password)
+* Next steps - create a normal user with password, set up zsh and its startup files
 
 # /etc/passwd
 You can see all users on the system in /etc/passwd - here are some sample lines:
