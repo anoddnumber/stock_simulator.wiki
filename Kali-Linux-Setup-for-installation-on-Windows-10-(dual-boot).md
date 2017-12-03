@@ -13,6 +13,9 @@ Kali Linux is based on Debian.
   * Specifically, do this: "You need to add nouveau.modeset=0 after this line "linux /live/vmlinuz-4.12.0-kali1-amd64 boot=live components splash username=root hostname=kali" So, it would look like this: linux /live/vmlinuz-4.12.0-kali1-amd64 boot=live components splash username=root hostname=kali nouveau.modeset=0 Then press F10 and you should be in."
 * Now I'm able to boot in successfully
 * I used GParted to shrink my Windows Partition by 200 GB and rebooted.
+* I pressed install for Kali Linux
+  * Following this: https://docs.kali.org/installation/kali-linux-hard-disk-install
+  * Getting an issue with Configuring my network during the installation. "Failure of key exchange and association" ... "The exchange of keys and association with the access point failed. Please check the WPA/WPA2 parameters you provided"
 
 # /etc/passwd
 You can see all users on the system in /etc/passwd - here are some sample lines:
