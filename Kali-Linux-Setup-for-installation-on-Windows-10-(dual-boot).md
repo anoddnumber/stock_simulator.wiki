@@ -29,6 +29,7 @@ Kali Linux is based on Debian.
   * When booting, the OS was stuck with "Flat Panel Table Invalid"
     * This helped fix the issue: https://wiki.archlinux.org/index.php/nouveau#Flat_Panel_Table_Invalid
     * I just added modprobe.blacklist=nouveau to the kernel options. I did this by pressing "e" on the menu and the line beginning with "linux" I added modprobe.blacklist=nouveau to the end.
+    * I followed the instructions here https://wiki.archlinux.org/index.php/Kernel_parameters#GRUB to make modprobe.blacklist=nouveau permanent
 
 # /etc/passwd
 You can see all users on the system in /etc/passwd - here are some sample lines:
