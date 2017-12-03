@@ -16,6 +16,11 @@ Kali Linux is based on Debian.
 * I pressed install for Kali Linux
   * Following this: https://docs.kali.org/installation/kali-linux-hard-disk-install
   * Getting an issue with Configuring my network during the installation. "Failure of key exchange and association" ... "The exchange of keys and association with the access point failed. Please check the WPA/WPA2 parameters you provided"
+* Skipping network configuration for now
+* Setting up users and passwords
+  * Just set up user "root" first with a password
+* Configure the clock requires you to have configured your network already, so skipping that.
+
 
 # /etc/passwd
 You can see all users on the system in /etc/passwd - here are some sample lines:
