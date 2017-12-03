@@ -5,6 +5,12 @@ Kali Linux is based on Debian.
 
 ## I am trying to install Kali Linux on a 64 bit Windows 10 machine, here were the steps I took:
 * Made a live USB: https://docs.kali.org/downloading/kali-linux-live-usb-install
+  * Downloaded Kali 64 bit with SHA256sum 395bc0af107806e5bf06edc6ac4af1f96caaf04f465831abf2f33ce51b73968d https://www.kali.org/downloads/
+  * Downloaded Win32 Disk Imager: https://launchpad.net/win32-image-writer
+  * Wrote the image to my USB
+* Tried booting up my computer with Kali Linux - ran into a problem saying "Invalid signature detected". This was because of Secure Boot - I disabled Secure Boot in the BIOS settings and I was able to get to the Kali Linux boot menu
+* I tried booting Kali Linux with Live but ran into an infinite loop. I followed the instructions here: https://www.reddit.com/r/linuxquestions/comments/78vml9/never_ending_a_start_job_is_running_for/
+  * Specifically, do this: "You need to add nouveau.modeset=0 after this line "linux /live/vmlinuz-4.12.0-kali1-amd64 boot=live components splash username=root hostname=kali" So, it would look like this: linux /live/vmlinuz-4.12.0-kali1-amd64 boot=live components splash username=root hostname=kali nouveau.modeset=0 Then press F10 and you should be in."
 
 # /etc/passwd
 You can see all users on the system in /etc/passwd - here are some sample lines:
