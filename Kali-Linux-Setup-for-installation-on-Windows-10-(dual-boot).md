@@ -25,7 +25,10 @@ Kali Linux is based on Debian.
   * Chose "Guided - use the largest continuous free space"
   * Chose "All files in one partition (recommended for new users)"
   * Installed Kali Linux on the correct partition (the 200 GB space one)
-
+* I rebooted and was able to select Kali
+  * When booting, the OS was stuck with "Flat Panel Table Invalid"
+    * This helped fix the issue: https://wiki.archlinux.org/index.php/nouveau#Flat_Panel_Table_Invalid
+    * I just added modprobe.blacklist=nouveau to the kernel options. I did this by pressing "e" on the menu and the line beginning with "linux" I added modprobe.blacklist=nouveau to the end.
 
 # /etc/passwd
 You can see all users on the system in /etc/passwd - here are some sample lines:
