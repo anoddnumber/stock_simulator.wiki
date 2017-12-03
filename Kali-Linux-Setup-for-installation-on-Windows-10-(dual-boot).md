@@ -20,6 +20,10 @@ Kali Linux is based on Debian.
 * Setting up users and passwords
   * Just set up user "root" first with a password
 * Configure the clock requires you to have configured your network already, so skipping that.
+* Detected Disks
+  * Chose "Guided - use the largest continuous free space"
+  * Chose "All files in one partition (recommended for new users)"
+  * Installed Kali Linux on the correct partition (the 200 GB space one)
 
 
 # /etc/passwd
