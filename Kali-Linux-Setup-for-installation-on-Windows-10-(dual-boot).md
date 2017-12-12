@@ -164,27 +164,26 @@ The default colors are pretty good, however you can change them by modifying the
 
     autoload -U colors && colors
     # Find the meanings here: https://www-s.acm.illinois.edu/workshops/zsh/prompt/escapes.html
-    export PS1="%{$fg[yellow]%}%n@%{$fg[cyan]%}%m %{$fg[red]%}~ " # left hand side prompt
-    export RPROMPT="%{$fg[cyan]%}%d" # right hand side prompt
+    export PS1="%{$fg[yellow]%}%n@%{$fg[cyan]%}%m %{$fg[red]%}~ %{$reset_color%}%" # left hand side prompt
+    export RPROMPT="%{$fg[cyan]%}%d%{$reset_color%}%" # right hand side prompt
+    
     
     bindkey '^[[3~' delete-char #make the delete button work
     bindkey '^[[1;5D' backward-word #make control + left = move back a word
     bindkey "^[[1;5C" forward-word #make control + right = move forward a word
     
     #git aliases
-    alias status=git status
-    alias gb=git branch
-    alias gd=git diff
-    alias gs=git status
-    alias rebase=git pull --rebase
-    alias notpushed=git log origin..HEAD
-    alias discardUnstaged=git checkout -- .
-    alias diffc=git diff --cached
-    alias undoCommit=git reset HEAD~1
-    alias discardChanges=git checkout -- #give filename at the end
-    alias graph=git log --all --graph --decorate --oneline
-    alias dryrun=brazil ws --dryrun --package
-    alias gitShow=git show #shows a diff of a commit (add the commit hash at the end)
+    alias gb='git branch'
+    alias gd='git diff'
+    alias gs='git status'
+    alias rebase='git pull --rebase'
+    alias notpushed='git log origin..HEAD'
+    alias discardUnstaged='git checkout -- .'
+    alias diffc='git diff --cached'
+    alias undoCommit='git reset HEAD~1'
+    alias discardChanges='git checkout --' #give filename at the end
+    alias graph='git log --all --graph --decorate --oneline'
+    alias gitShow='git show' #shows a diff of a commit (add the commit hash at the end)
     
     function cd() { builtin cd "$@" && ls -ah; }
     function pwd() { builtin pwd -P;}
