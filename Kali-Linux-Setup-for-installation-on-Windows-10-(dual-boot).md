@@ -142,8 +142,9 @@ I added the following to my ~/.zshrc file to make the prompt show up on the left
 
     autoload -U colors && colors
     # Find the meanings here: https://www-s.acm.illinois.edu/workshops/zsh/prompt/escapes.html
-    export PS1="%{$fg[yellow]%}%n@%{$fg[cyan]%}%m %{$fg[red]%}~ " # left hand side prompt
-    export RPROMPT="%{$fg[cyan]%}%d" # right hand side prompt
+    export PS1="%{$fg[yellow]%}%n@%{$fg[cyan]%}%m %{$fg[red]%}~ %{$reset_color%}%" # left hand side prompt
+    export RPROMPT="%{$fg[cyan]%}%d%{$reset_color%}%" # right hand side prompt
+
 
 # ls
 Located in /bin - colors are off by default. I created an alias for it (alias ls='ls --color').
