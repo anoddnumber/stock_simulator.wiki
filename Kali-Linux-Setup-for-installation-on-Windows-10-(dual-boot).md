@@ -32,7 +32,8 @@ Kali Linux is based on Debian.
     * I followed the instructions here https://wiki.archlinux.org/index.php/Kernel_parameters#GRUB to make modprobe.blacklist=nouveau permanent
 * I got the wifi working (after installing Kali, there was no problem entering the WiFi password)
 * Next steps - create a normal user with password, set up zsh and its startup files
-* 
+* Created a user with adduser --shell /bin/zsh {username}
+* Logged into my new user
 
 # /etc/passwd
 You can see all users on the system in /etc/passwd - here are some sample lines:
