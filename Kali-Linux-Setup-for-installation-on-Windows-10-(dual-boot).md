@@ -34,6 +34,7 @@ Kali Linux is based on Debian.
 * Next steps - create a normal user with password, set up zsh and its startup files
 * Created a user with adduser --shell /bin/zsh {username}
 * Logged into my new user
+* Added in customized shell prompt (see below under Shell Prompt)
 
 # /etc/passwd
 You can see all users on the system in /etc/passwd - here are some sample lines:
@@ -133,11 +134,12 @@ These include the following (located in /usr/sbin):
 
 # Shell Prompt
 
-I added the following to my ~/.zshrc file to make the prompt show up on the left and right sides.
+I added the following to my ~/.zshrc file to make the prompt show up on the left and right sides with colors.
 
+    autoload -U colors && colors
     # Find the meanings here: https://www-s.acm.illinois.edu/workshops/zsh/prompt/escapes.html
-    export PS1='%n@%m:%# ' # left hand side prompt
-    export RPROMPT='%d' # right hand side prompt
+    export PS1="%{$fg[yellow]%}%n@%{$fg[cyan]%}%m %{$fg[red]%}~ " # left hand side prompt
+    export RPROMPT="%{$fg[cyan]%}%d" # right hand side prompt
 
 # ls
 Located in /bin - colors are off by default. I created an alias for it (alias ls='ls --color').
