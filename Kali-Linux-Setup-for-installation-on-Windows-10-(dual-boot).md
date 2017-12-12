@@ -32,6 +32,7 @@ Kali Linux is based on Debian.
     * I followed the instructions here https://wiki.archlinux.org/index.php/Kernel_parameters#GRUB to make modprobe.blacklist=nouveau permanent
 * I got the wifi working (after installing Kali, there was no problem entering the WiFi password)
 * Next steps - create a normal user with password, set up zsh and its startup files
+* 
 
 # /etc/passwd
 You can see all users on the system in /etc/passwd - here are some sample lines:
@@ -79,7 +80,8 @@ Resources:
 To modify a user, you will need to modify the /etc/passwd file. You probably don't want to edit it manually, so use tools given to you by linux instead.
 
 These include the following (located in /usr/sbin):
-* useradd - adds a user
+* adduser - adds a user
+* useradd - adds a user, this is a lower level function. You most likely want to use adduser instead
 * userdel - removes a user
 * usermod - change home directory, probably does other things too
 * chsh - change default shell
