@@ -36,6 +36,9 @@ Kali Linux is based on Debian.
 * Logged into my new user
 * Added in customized shell prompt (see Shell Prompt section below)
 * Added in customized .zshrc (see .zshrc section below
+* Added myself to the sudoers list (command must be done by root)
+
+    adduser samswong sudo
 
 # /etc/passwd
 You can see all users on the system in /etc/passwd - here are some sample lines:
