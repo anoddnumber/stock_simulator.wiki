@@ -1,4 +1,5 @@
-12/18/2017 - 8:58 PM (prep)
+12/18/2017 - 8:58 PM -10:00 PM (prep)
+Time Spent: 1 hour 2 minutes
 
 Topics:
 * File management
