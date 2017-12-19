@@ -7,3 +7,6 @@ Topics:
 * I/O
 * Device management
 * Security
+* Virtualization
+* Concurrency
+* Persistence
