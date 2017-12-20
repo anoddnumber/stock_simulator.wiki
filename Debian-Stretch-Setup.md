@@ -9,3 +9,4 @@
   * sync
 * started the debian graphical installer
 * formatted the free space with the ext4 filesystem
+* I'm having problems getting my wifi interface working. I got "Failed to start Raise network interfaces" as an error while booting. I edited /etc/network/interfaces to not source /etc/network/interfaces.d/setup which got rid of the error. However, wifi doesn't work (can't even look for wireless networks). I think the problem is something about missing firmware.
