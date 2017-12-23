@@ -19,5 +19,7 @@
     * sudo apt-get update
   * Install zsh
     * sudo apt-get install zsh
-* Changed shell to zsh
+* Changed shell to zsh and rebooted
   * chsh -s /usr/bin/zsh
+* Added .zshrc file (see Kali Linux wiki for the file)
+* Changed the terminal theme to dark in preferences
