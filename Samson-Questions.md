@@ -5,8 +5,11 @@ How can you get basic information about your operating system?
 How do you manage processes in Linux?
 > top, ps, kill... {todo}
 
-What do the bits in ls -l mean?
-> 
+What does the output of ls -l mean?
+> First spot is file type, possible values are - (regular file), d (directory), l (symbolic link), p (named pipe), s (socket), c (character device file), b (block device file), D (Door).
+
+Resources:
+* https://unix.stackexchange.com/questions/103114/what-do-the-fields-in-ls-al-output-mean
 
 How do man pages work?
 > Many commands, config files, and daemons have man pages for them. They're typically located in /usr/share/man. You can use the whereis command to find the location of manpages. man -k or the apropros command can let you search all the man pages for a string. The whatis command will give you a description of a man page. There are 9 sections of man pages listed below:
