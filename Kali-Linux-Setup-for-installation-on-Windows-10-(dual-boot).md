@@ -185,7 +185,10 @@ The default colors are pretty good, however you can change them by modifying the
     alias discardChanges='git checkout --' #give filename at the end
     alias graph='git log --all --graph --decorate --oneline'
     alias gitShow='git show' #shows a diff of a commit (add the commit hash at the end)
-    
+
+    alias ll='ls -ltra'
+    alias ls='ls --color'
+
     function cd() { builtin cd "$@" && ls -ah; }
     function pwd() { builtin pwd -P;}
     function squash() { git rebase -i HEAD~$1; }
