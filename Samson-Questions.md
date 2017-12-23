@@ -302,6 +302,9 @@ What encryption cipher is used to encrypt user passwords?
 How do users stay logged in? (authentication token/cookies/query string parameter?)
 
 # Unix/Linux
+How can you get basic information about your operating system?
+> Use the uname command. Look at the man page for the different type of information it can give you. Use lsb_release for distribution specific information (lsb = Linux Standard Base). 
+
 How do man pages work?
 > Many commands, config files, and daemons have man pages for them. They're typically located in /usr/share/man. You can use the whereis command to find the location of manpages. man -k or the apropros command can let you search all the man pages for a string. The whatis command will give you a description of a man page. There are 9 sections of man pages listed below:
 
