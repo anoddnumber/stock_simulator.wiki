@@ -194,6 +194,7 @@ The default colors are pretty good, however you can change them by modifying the
     alias .4='cd ../../../../'                  # Go back 4 directory levels
     alias .5='cd ../../../../../'               # Go back 5 directory levels
     alias .6='cd ../../../../../../'            # Go back 6 directory levels
+    alias ws='cd /home/samswong/workspace'
 
     function cd() { builtin cd "$@" && ls -ah; }
     function pwd() { builtin pwd -P;}
