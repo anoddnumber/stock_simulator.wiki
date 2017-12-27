@@ -351,6 +351,9 @@ Resources:
 * http://stackoverflow.com/questions/2998215/if-python-is-interpreted-what-are-pyc-files
 
 # Github
+How do you clone a repository?
+> Using the URL provided by git won't work right off the bat sometimes. Instead of using git@github.com ... use something like this: git clone https://github.com/anoddnumber/OSHomework.git
+
 What is a pull request?
 > A pull request is a way to tell the owner of a project about changes you made to their project. The changes can be reviewed by an owner and then merged into the project. Any additional commits to the branch which the pull request was created from will be reflected in the pull request, which makes adding additional fixes easy.
 
