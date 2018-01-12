@@ -48,6 +48,7 @@ Kali Linux is based on Debian.
     sudo chmod a+rx /usr/local/bin/youtube-dl
 
   * Instructions here: https://rg3.github.io/youtube-dl/download.html
+* Some reason my /etc/apt/sources.list file just contains commented lines with no repositories - what repositories should I use? Note: I'm able to still search for packages - but all of them are already installed locally!
 
 # /etc/passwd
 You can see all users on the system in /etc/passwd - here are some sample lines:
