@@ -2,6 +2,7 @@
 Kali Linux is based on Debian.
 * Uses apt-get as a package manager.
   * Use apt-cache to search for packages.
+  * NEW: you can just use apt now instead. It's a mix of apt-get and apt-cache and is supposed to be more user friendly.
 
 ## I am trying to install Kali Linux on a 64 bit Windows 10 machine, here were the steps I took:
 * Made a live USB: https://docs.kali.org/downloading/kali-linux-live-usb-install
