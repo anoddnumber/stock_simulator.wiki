@@ -40,6 +40,14 @@ Kali Linux is based on Debian.
 
     adduser samswong sudo
 
+* I downloaded youtube-dl
+
+    sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl
+    
+    sudo chmod a+rx /usr/local/bin/youtube-dl
+
+  * Instructions here: https://rg3.github.io/youtube-dl/download.html
+
 # /etc/passwd
 You can see all users on the system in /etc/passwd - here are some sample lines:
 
