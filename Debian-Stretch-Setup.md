@@ -35,3 +35,5 @@
 * I installed vim-gui-common to fix this
   * sudo apt-get install vim-gui-common
   * I got this information from here: https://askubuntu.com/questions/284957/vi-getting-multiple-sorry-the-command-is-not-available-in-this-version-af
+* I installed the java jdk (1.8)
+  * sudo apt install default-jdk
