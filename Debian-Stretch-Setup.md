@@ -25,3 +25,8 @@
 * Changed the terminal theme to dark in preferences
 * I installed git (/usr/bin/git, version 2.11.0)
   * sudo apt-get install git
+* I created a workspace at /home/samswong/workspace
+* I cloned my vim repository there
+  * git clone https://github.com/anoddnumber/vim
+* I created a symbolic link of ~/.vimrc to my .vimrc in my local vim repo
+  * ln -s workspace/vim/.vimrc ~/.vimrc
