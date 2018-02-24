@@ -30,3 +30,8 @@
   * git clone https://github.com/anoddnumber/vim
 * I created a symbolic link of ~/.vimrc to my .vimrc in my local vim repo
   * ln -s workspace/vim/.vimrc ~/.vimrc
+* I got this error when trying to use vim
+  * E319: Sorry, the command is not available in this version: syntax on " Turn on syntax highlighting
+* I installed vim-gui-common to fix this
+  * sudo apt-get install vim-gui-common
+  * I got this information from here: https://askubuntu.com/questions/284957/vi-getting-multiple-sorry-the-command-is-not-available-in-this-version-af
