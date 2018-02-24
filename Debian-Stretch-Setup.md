@@ -37,3 +37,5 @@
   * I got this information from here: https://askubuntu.com/questions/284957/vi-getting-multiple-sorry-the-command-is-not-available-in-this-version-af
 * I installed the java jdk (1.8)
   * sudo apt install default-jdk
+* I set up my git email
+  * git config --global user.email "suchanoddnumber@gmail.com"
