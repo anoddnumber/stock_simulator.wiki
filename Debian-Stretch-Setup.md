@@ -23,3 +23,5 @@
   * chsh -s /usr/bin/zsh
 * Added .zshrc file (see Kali Linux wiki for the file)
 * Changed the terminal theme to dark in preferences
+* I installed git (/usr/bin/git, version 2.11.0)
+  * sudo apt-get install git
