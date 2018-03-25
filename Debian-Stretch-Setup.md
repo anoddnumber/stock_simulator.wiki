@@ -39,3 +39,8 @@
   * sudo apt install default-jdk
 * I set up my git email
   * git config --global user.email "suchanoddnumber@gmail.com"
+* I installed curl
+  * sudo apt install curl
+* I installed nodejs by following these instructions: https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
+  * curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -
+  * sudo apt-get install -y nodejs
