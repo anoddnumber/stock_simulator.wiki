@@ -4,3 +4,4 @@ This project uses HTML5, Javascript, CSS, MongoDB, PyMongo, Jinja2, Flask, and B
 
 
 https://intrinio.com/
+https://www.quandl.com/search?query=&filter[]=Free
