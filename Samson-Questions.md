@@ -475,6 +475,10 @@ Youtube-dl
 
     youtube-dl --ignore-errors --extract-audio --audio-format m4a https://www.youtube.com/playlist?list=PLS2-6qZTlY8MPJge1GnRfNFVCzo3OVd4O
 
+2) Download a video for the audio
+
+    youtube-dl -x --audio-format mp3 "https://www.youtube.com/watch?v=btPJPFnesV4"
+
 Resources:
 * https://github.com/rg3/youtube-dl/
 
