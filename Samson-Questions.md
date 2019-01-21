@@ -477,7 +477,7 @@ Youtube-dl
 
 2) Download a video for the audio
 
-    youtube-dl -x --audio-format mp3 "https://www.youtube.com/watch?v=btPJPFnesV4"
+    youtube-dl -x --audio-format mp3 "{youtube_link}"
 
 Resources:
 * https://github.com/rg3/youtube-dl/
