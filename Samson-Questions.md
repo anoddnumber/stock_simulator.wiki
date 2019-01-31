@@ -473,7 +473,7 @@ Youtube-dl
 
 1) Download a playlist and convert files to an audio format:
 
-    youtube-dl --ignore-errors --extract-audio --audio-format m4a https://www.youtube.com/playlist?list=PLS2-6qZTlY8MPJge1GnRfNFVCzo3OVd4O
+    youtube-dl --ignore-errors --extract-audio --audio-format mp3 https://www.youtube.com/playlist?list=PLS2-6qZTlY8MPJge1GnRfNFVCzo3OVd4O
 
 2) Download a video for the audio
 
