@@ -495,6 +495,12 @@ Resources:
 
 ***
 
+Sound in VirtualBox
+
+Make sure to use Intel HD Audio from Settings -> Audio
+
+***
+
 How do you download a website?
 
     //The -k is needed to convert the links properly
