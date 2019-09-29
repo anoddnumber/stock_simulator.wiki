@@ -484,6 +484,14 @@ Resources:
 
 ***
 
+Renaming files - use the rename command:
+
+The following will rename all files in a directory by replacing the last dash and everything after it in each file name with ".mp3"
+
+    rename -n 's/-(?!.*-).*/.mp3/' *
+
+***
+
 Chromium in VirtualBox, Ubuntu
 
 Chromium won't render properly unless you add --use-gl=angle to all the Exec lines in /usr/share/applications/chromium-browser.desktop. Or you can start it up via command line:
